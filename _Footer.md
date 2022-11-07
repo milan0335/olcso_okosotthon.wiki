@@ -1,0 +1,1 @@
+Gaál-Takács Milán Márk (OQKCKN)
