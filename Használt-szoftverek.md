@@ -4,7 +4,7 @@ Projekt során felhasznált szoftverek
 > 0-24 elérhetőnek kell lennie
 * Raspberry PI 3 - Kali Linux 64bit operációs rendszer
 > Távoli eléréshez és commitok hozzáadására van kizárólag
-> Az otthon működéséhez nem szükséges
+> (Az otthon működéséhez nem szükséges)
 * Balena Etcher
 > Operációs rendszerek adattárolóra flashelésére van
 * Xiaomi Mi Home mobil alkalmazás
